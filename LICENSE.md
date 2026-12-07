@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Survive Overnight Mega Store Script](https://img.shields.io/badge/Download%20Survive%20Overnight%20Mega%20Store%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
+[![Download Survive Overnight Mega Store Script](https://img.shields.io/badge/Download%20Survive%20Overnight%20Mega%20Store%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Survive Overnight Mega Store Script** for Roblox — God Mod
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
 
 </div>
 
